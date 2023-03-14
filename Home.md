@@ -2,6 +2,7 @@ Welcome to the labosi wiki!
  
 # Unos studenata koji su upisani u kolegij
 
+- | -
 Identifikator | Unos studenata koji su upisani u kolegij
 - | -
 Zahtjev | Sustav će osigurati mogućnost dodavanja novih studenata u bazu podataka uz kriteriju da su studenti upisali kolegij na koji je sustav fokusiran.
